@@ -77,7 +77,7 @@ Using **Active Directory Users and Computers (ADUC)** on the domain controller (
 
 I also organized the Active Directory structure by separating departmental user accounts under the **Departments OU**, which contains Finance Department, HR Department, IT Department and Management.
 
-The **Groups OU** is further organized into three sub-OUs:
+The **Groups** OU is further organized into three sub-OUs:
 
  - **Administrative Groups** – Contains administrative security groups.
  - **Domain Local Groups** – Intended for managing access to shared resources and assigning permissions.
