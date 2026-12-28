@@ -61,7 +61,7 @@ ________________________________________________________________________________
    - **Users**: Added test users to each OU with specific roles.
    - **Groups**: Configured security groups (e.g., Systems Administrators, Cybersecurity Specialists, and Helpdesk) for resource access control.
 
-![OU](https://github.com/user-attachments/assets/8befe579-17ce-4919-8a17-9b883f247b17)
+![OU](https://github.com/Majin-Kilane/Active-Directory/blob/main/OUs.PNG)
 
 **2.1 Create Admin Group and Add a member**
 
