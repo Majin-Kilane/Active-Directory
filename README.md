@@ -61,9 +61,9 @@ ________________________________________________________________________________
    - **Users**: Added test users to each OU with specific roles.
    - **Groups**: Configured security groups (e.g., Systems Administrators, Cybersecurity Specialists, and Helpdesk) for resource access control.
 
-![OU](https://github.com/Majin-Kilane/Active-Directory/blob/main/OUs.PNG)
+![Users](https://github.com/Majin-Kilane/Active-Directory/blob/main/Users.PNG)
 
-**2.1 Create Admin Group and Add a member**
+**2.1 Create Administrative Groups**
 
 In this section, I created a dedicated **Administrative Groups** OU under the main **Groups** OU to centralise administrative security groups and simplify access management within the Active Directory environment.
 
@@ -86,13 +86,13 @@ The **Groups** OU is further organized into three sub-OUs:
 This structure supports **Role-Based Access Control (RBAC)** and the principle of least privilege by separating administrative responsibilities, departmental membership and resource permissions. The appropriate permissions will be delegated to each administrative group according to its assigned responsibilities.
 
 
-<img width="744" height="374" alt="02  Create Admin Group and Add member" src="https://github.com/user-attachments/assets/73ff7d97-0911-458b-aeb4-83ee68f5d365" />
+![OU](https://github.com/Majin-Kilane/Active-Directory/blob/main/OUs.PNG)
 
 
 **2.1.1 Delegate Security Permissions to an OU to a security group**
 
 
-<img width="750" height="515" alt="03  Giving Permissions to Admin Group 0 2" src="https://github.com/user-attachments/assets/59d9fcfc-8ac4-45c0-bcc3-4916b5b49bcb" />
+![Permissions](https://github.com/Majin-Kilane/Active-Directory/blob/main/DelegatePermissions.PNG)
 
 
 
