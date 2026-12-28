@@ -65,7 +65,27 @@ ________________________________________________________________________________
 
 **2.1 Create Admin Group and Add a member**
 
-In this section, I created and assigned a security group to streamline administrative access within the **01. Jozi_Branch** organizational unit. This involved opening **Active Directory Users and Computers** on mydomain.com, creating a **Universal security group** named Jozi Administrators within the **01. Jozi_Branch** OU, and adding a user to that group via the **Member Of** tab. These steps ensure proper role-based access control and simplify permissions management across the environment.
+In this section, I created a dedicated Administrative Groups OU under the main Groups OU to centralise administrative security groups and simplify access management within the Active Directory environment.
+
+Using Active Directory Users and Computers (ADUC) on the domain controller (HL-DC), I navigated to mydomain.com → Groups → Administrative Groups and created the following Global Security Groups:
+
+ - GG_Domain_Admins_Custom – Custom group intended for delegated domain administration.
+ - GG_Helpdesk – Handles basic user account support, including password resets and account unlocks.
+ - GG_IT_Support – Provides general IT support and selected user management permissions.
+ - GG_Server_Admins – Manages designated member servers.
+ - GG_Workstation_Admins – Manages Windows client computers.
+
+I also organised the Active Directory structure by separating departmental user accounts under the Departments OU, which contains Finance Department, HR Department, IT Department and Management.
+
+The Groups OU is further organised into three sub-OUs:
+
+Administrative Groups – Contains administrative security groups.
+
+Domain Local Groups – Intended for managing access to shared resources and assigning permissions.
+
+Global Groups – Intended for grouping users according to departments and job roles.
+
+This structure supports Role-Based Access Control (RBAC) and the principle of least privilege by separating administrative responsibilities, departmental membership and resource permissions. The appropriate permissions will be delegated to each administrative group according to its assigned responsibilities.
 
 
 <img width="744" height="374" alt="02  Create Admin Group and Add member" src="https://github.com/user-attachments/assets/73ff7d97-0911-458b-aeb4-83ee68f5d365" />
