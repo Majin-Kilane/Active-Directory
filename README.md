@@ -102,12 +102,11 @@ In this section, I delegated specific administrative permissions to designated s
 ![GG_ITSupportPermissions](https://github.com/Majin-Kilane/Active-Directory/blob/main/DelegatePermissions_ITSupp2.PNG)
 
 
-**2.2 Configure Protected User**
+**2.2 Configure Protected Users Security Group**
 
-In this section, I configured a protected user account to enhance identity security for high-risk or privileged roles. This process involved opening **Active Directory Users and Computers**, locating the specific account under the appropriate OU, and enabling the **Protected Users** security group membership. By applying this group, the account is shielded from legacy authentication protocols, vulnerable credential mechanisms, and certain impersonation techniques. These settings significantly reduce the attack surface and support a more resilient authentication framework within the environment.
+In this section, I strengthened Active Directory security by adding designated privileged administrative accounts to the built-in **Protected Users** security group. This provides additional protection against credential theft by restricting certain authentication methods and credential storage mechanisms. This security measure helps reduce the risk of compromised administrative credentials and supports the principle of least privilege.
 
-
-<img width="744" height="497" alt="01  Protected User" src="https://github.com/user-attachments/assets/355effbd-47cf-43df-b4ff-c4a7837955c1" />
+![Protected User](https://github.com/Majin-Kilane/Active-Directory/blob/main/ProtectedUser.PNG)
 
 ### 3. Advanced Security Policies:
 In this section, I configured several key security policies to enhance the overall security posture of the network. These included **password policies**, **account lockout**, and **Kerberos**, and . Each of these policies plays a critical role in securing user accounts and preventing unauthorized access to the system. Below, I’ll walk through each of these settings individually.
