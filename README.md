@@ -93,11 +93,11 @@ This structure supports **Role-Based Access Control (RBAC)** and the principle o
 
 In this section, I delegated specific administrative permissions to designated security groups within the **Departments** OU using the **Delegation of Control Wizard** in Active Directory Users and Computers (ADUC). This included assigning password reset and account unlock permissions to GG_Helpdesk, while granting GG_IT_Support additional user management permissions. This approach simplifies administrative tasks, promotes role-based access control (RBAC), and enforces the principle of least privilege by ensuring each group receives only the permissions required for its responsibilities.
 
-**Helpdesk Permissions**
+ - **Helpdesk Permissions**
 
 ![GG_HelpdeskPermissions](https://github.com/Majin-Kilane/Active-Directory/blob/main/DelegatePermissions.PNG)
 
-**IT Support Permissions**
+ - **IT Support Permissions**
 
 ![GG_ITSupportPermissions](https://github.com/Majin-Kilane/Active-Directory/blob/main/DelegatePermissions_ITSupp2.PNG)
 
